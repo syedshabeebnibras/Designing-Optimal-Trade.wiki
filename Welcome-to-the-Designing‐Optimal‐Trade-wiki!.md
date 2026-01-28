@@ -2,7 +2,7 @@
 What You Just Built
 You've learned to optimize trade size by balancing return against market impact. Here's what each piece does:
 
-**Profit function (P(x)=αx−βx**2 −cx)**: This models the fundamental tradeoff in trading. The linear term αx captures expected gains, while the quadratic term βx**2 captures market impact that grows faster than your position. Transaction costs cx are a fixed drag per share.
+**Profit function (P(x)=αx−x²−cx)**: This models the fundamental tradeoff in trading. The linear term αx captures expected gains, while the quadratic term x² captures market impact that grows faster than your position. Transaction costs cx are a fixed drag per share.
 
 **First-order condition (P′(x)=0)**: Setting the derivative to zero finds where marginal benefit equals marginal cost. The solution x∗ =(α−c)/2β gives you an exact, defensible answer to "how much should I trade?"
 
